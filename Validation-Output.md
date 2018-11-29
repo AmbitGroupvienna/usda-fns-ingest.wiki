@@ -1,5 +1,5 @@
-Validation Output
-Validation is outputting in json format, here’s roughly what it is outputting using Open API Specification
+Validation Output (Alpha)
+Validation is outputting in json format, here’s roughly what it is outputting using Open API Specification.
 ```
   Error:
     type: "object"
