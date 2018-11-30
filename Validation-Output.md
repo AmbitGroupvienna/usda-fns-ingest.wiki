@@ -83,3 +83,85 @@ Validation is outputting in json format, here’s roughly what it is outputting 
       invalid_row_count:
         type: "integer"
 ```
+
+A Sample output would look something like this:
+```
+{
+    "valid": false,
+    "tables": [
+        {
+            "valid_row_count": 2,
+            "invalid_row_count": 3,
+            "headers": [
+                "Name",
+                "Title",
+                "level"
+            ],
+            "rows": [
+                {
+                    "row_number": 2,
+                    "errors": [],
+                    "data": {
+                        "Name": "Guido",
+                        "Title": "BDFL",
+                        "level": "20"
+                    }
+                },
+                {
+                    "row_number": 3,
+                    "errors": [
+                        {
+                            "code": "blank-row",
+                            "message": "Row 3 is completely blank",
+                            "message-data": {}
+                        }
+                    ],
+                    "data": {}
+                },
+                {
+                    "row_number": 4,
+                    "errors": [
+                        {
+                            "code": "extra-value",
+                            "column-number": 4,
+                            "message": "Row 4 has an extra value in column 4",
+                            "message-data": {}
+                        }
+                    ],
+                    "data": {
+                        "Name": "Catherine",
+                        "Title": "",
+                        "level": "9"
+                    }
+                },
+                {
+                    "row_number": 5,
+                    "errors": [
+                        {
+                            "code": "blank-row",
+                            "message": "Row 5 is completely blank",
+                            "message-data": {}
+                        }
+                    ],
+                    "data": {
+                        "Name": "",
+                        "Title": ""
+                    }
+                },
+                {
+                    "row_number": 6,
+                    "errors": [],
+                    "data": {
+                        "Name": "Tony",
+                        "Title": "Engineer",
+                        "level": "10"
+                    }
+                }
+            ],
+            "whole_table_errors": []
+        }
+    ],
+    "valid_row_count": 2,
+    "invalid_row_count": 3
+}
+```
