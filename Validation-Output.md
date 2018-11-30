@@ -84,7 +84,7 @@ Validation is outputting in json format, here’s roughly what it is outputting 
         type: "integer"
 ```
 
-A Sample output would look something like this:
+A Sample output would look something like this (This doesn't have the actual data used by USDA, but JSON object keys look the same):
 ```
 {
     "valid": false,
