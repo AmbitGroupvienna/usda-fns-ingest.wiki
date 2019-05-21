@@ -46,6 +46,13 @@ If using CSV, a header row is expected before the data.  You can see a sample in
 * For “Content:” Paste in CSV
 * Click “Post”
 
+## Output
+
+You can view the validation output specification [here](Validation-Output).
+
+You can see Sample Output for this particular input [below](#sample-output).
+
+
 ### Sample Input (JSON)
 
 ```json
