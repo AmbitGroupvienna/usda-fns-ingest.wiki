@@ -6,7 +6,7 @@ Note: This API is currently in development. Please let us know if you encounter 
 
 Sections:
 
-* Installation & Deployment
+* Installation & [Deployment](Deployment)
 * Using the FNS Validator Service
     - [REST API](REST-API)
     - [Validation Output](Validation-Output)
