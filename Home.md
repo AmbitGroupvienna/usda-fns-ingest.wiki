@@ -4,7 +4,7 @@ The FNS Data Validation Service is an Application Program Interface (API) that l
 
 Note: This API is currently in development. Please let us know if you encounter any problems or confusions when using it. [Your feedback](https://github.com/18F/usda-fns-ingest/issues) will help us make this tool better and more user-friendly.
 
-Sections:
+### Sections
 
 * Installation & [Deployment](Deployment)
 * Using the FNS Validator Service
