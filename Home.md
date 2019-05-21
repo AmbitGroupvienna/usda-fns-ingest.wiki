@@ -8,6 +8,7 @@ Note: This API is currently in development. Please let us know if you encounter 
 
 * Installation & [Deployment](Deployment)
 * Using the FNS Validator Service
+    - [Web UI](Web-UI)
     - [REST API](REST-API)
     - [Validation Output](Validation-Output)
     - [FNS 742 Field Mappings](FNS-742-Field-Mappings)
