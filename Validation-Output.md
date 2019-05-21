@@ -1,6 +1,7 @@
 Validation Output (Alpha)
 Validation is outputting in json format, here’s roughly what it is outputting using Open API Specification.
-```
+
+```yaml
   Error:
     type: "object"
     required:
@@ -85,7 +86,8 @@ Validation is outputting in json format, here’s roughly what it is outputting 
 ```
 
 A Sample output would look something like this (This doesn't have the actual data used by USDA, but JSON object keys look the same):
-```
+
+```json
 {
     "valid": false,
     "tables": [
