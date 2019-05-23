@@ -1,16 +1,16 @@
-Current field names have some extra data such as `_16_` prefix and inconsistency with capitalization.  Here's a new suggestion to clean them up.
+Current field names have some extra data such as `_16_` prefix and inconsistency with capitalization.  Here's a new suggestion to clean them up.  There are a few fields that will no longer be required because the purpose of the tool is to help validate the data before submission, and not to identify a particular school.
 
 | Fields in FNS-742 | Name used in USDA Data Ingestor | New Name Used |
 |-------------------|-----------------------------------|------------------|
 | State Agency Name | _16_State_ID | state_id |
-| SFA ID # | _16_SFA_ID | sfa_id
-| Type of SFA: Public | _16_TypeSFA_Public | type_sfa_public |
+| ~~SFA ID #~~ | ~~_16_SFA_ID~~ | ~~sfa_id~~ |
+| ~~Type of SFA: Public~~ | ~~_16_TypeSFA_Public~~ | ~~type_sfa_public~~ |
 | Type of SFA: Private | _16_TypeSFA_Private | type_sfa_private |
 | School Year From | _16_School_Year_From | school_year_from |
 | School Year To | _16_School_Year_To | school_year_to |
-| SFA Name | _16_SFA_Name | sfa_name |
-| SFA City | _16_SFA_City | sfa_city |
-| SFA Zip Code | _16_SFA_Zip_Code | sfa_zip_code |
+| ~~SFA Name~~ | ~~_16_SFA_Name~~ | ~~sfa_name~~ |
+| ~~SFA City~~ | ~~_16_SFA_City~~ | ~~sfa_city~~ |
+| ~~SFA Zip Code~~ | ~~_16_SFA_Zip_Code~~ | ~~sfa_zip_code~~ |
 | 1-1A | _16_11A_nonrcci_schl | S11A_non_rcci_schl |
 | 1-1B | _16_11B_nonrcci_stud | S11B_non_rcci_stud |
 | 1-2A | _16_12A_rcci_schl | S12A_rcci_schl |
