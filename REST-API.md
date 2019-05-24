@@ -4,11 +4,11 @@ Some operations of the FNS Data Validation Service are available via a RESTful A
 
 ## List uploads
 
-`GET` to /data_ingest/api/ for a list of all uploads.
+`GET` to `/data_ingest/api/` for a list of all uploads.
 
 ## Validate
 
-`POST` to /data_ingest/api/validate/ to apply your app's validator
+`POST` to `/data_ingest/api/validate/` to apply your app's validator
 to a payload.  This will not insert the rows, but will provide 
 error information.
 
