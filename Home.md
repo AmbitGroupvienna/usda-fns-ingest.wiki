@@ -10,6 +10,7 @@ Note: This API is currently in development. Please let us know if you encounter 
 * Using the FNS Validator Service
     - [[Web UI]]
     - [[REST API]]
+    - [[Input]]
     - [[Validation Output]]
     - [[FNS 742 Field Mappings]]
 * [[Modifying the FNS Validator Service]]
