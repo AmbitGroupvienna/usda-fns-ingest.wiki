@@ -34,7 +34,7 @@ If using JSON, the validation service expects a list of objects (dictionaries) w
 
 ```
 
-Start with one set of data first (this is an array with one object/dictionary). You can see a sample input in JSON format [here](#sample-input-json).
+Start with one set of data first (this is an array with one object/dictionary). You can see a [sample input in JSON format](#sample-input-json) below.
 
 * Go to `https://{host-name}/data_ingest/api/validate/`
 * For “Media type:” Choose: `application/json`
@@ -42,7 +42,7 @@ Start with one set of data first (this is an array with one object/dictionary). 
 * Click “Post”
 
 ### CSV format
-If using CSV, a header row is expected before the data.  You can see a sample input in CSV format [here](#sample-input-csv).
+If using CSV, a header row is expected before the data.  You can see a [sample input in CSV format] below (#sample-input-csv).
 
 * Go to `https://{host-name}/data_ingest/api/validate/`
 * For “Media type:” Choose: text/csv
@@ -51,9 +51,9 @@ If using CSV, a header row is expected before the data.  You can see a sample in
 
 ## Output
 
-You can view the validation output specification [here](Validation-Output).
+You can view the [validation output specification](Validation-Output).
 
-You can see Sample Output for this particular input [below](#sample-output).
+You can see [Sample Output for this particular input](#sample-output) below.
 
 
 ### Sample Input (JSON)
