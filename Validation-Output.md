@@ -1,9 +1,10 @@
-(Need to update to make it more FNS specific)
+**(Need to update sample data to make it more FNS specific)**
+
 ### Responses
 
 After data is posted to the `validate` endpoint, one will expect a JSON response.
 
-#### Code: 200 - OK
+#### HTTP Code: 200 - OK
 
 ##### Description
 
@@ -111,18 +112,17 @@ The response will be a JSON object with the following items:
 
 ##### Error Codes
 
-Each validator will provide a different set of error codes.  Some of the codes will be provided by the validator based on the available checks it performs.  Some validators will require app's owner to define their own set of error codes.  In this case, the app's owner will provide the error code specification.
+There are different types of error codes being used here.  There are error codes provided by [GoodTables Validator](#GoodTables-Validator), and FNS Edit Checks.
 
 ###### GoodTables Validator
 
 GoodTables validator comes with its own set of error codes.  See the [validation](https://github.com/frictionlessdata/goodtables-py#validation) it performs where each check is an error code. Here's the [data quality specification](https://github.com/frictionlessdata/data-quality-spec/blob/master/spec.json) that defines all the available error codes from GoodTables.
 
-###### Rowwise Validator
+###### FNS Edit Checks
 
-This includes both JSON Logic Validator and SQL Validator.  This type of validators requires the app's owner to define an error code for each rule definition.  Check with app's owner to obtain a list of error codes.  For more details on how to create your own rules, see [documentation on customizing a rowwise validator](customize.md#with-a-rowwise-validator).
+FNS has edit checks that have their own set of error code.  See the latest [rules specification](https://github.com/18F/usda-fns-ingest/blob/master/usda_fns_ingestor/usda_sql_rules.yml) for details.  Each edit checks have an `error_code` and their own specific messages.  If the data failed an edit checks, the error code and message will be shown in the validation output (response).  If a particular field that requires to run the check is missing, the error message will be different than what is specified in the rules specification.
 
-
-#### Code: 400 - Bad Request
+#### HTTP Code: 400 - Bad Request
 
 ##### Description
 
