@@ -1,3 +1,6 @@
+(May pull out input/output to its own section, since Web UI and API will have the same input and output)
+(Update sample data as they are outdated)
+
 The FNS Data Validation Service includes a simple web UI that allows a user to interactively upload files and see validation results. You can access the web UI on the instance where the validator is running at `https://{host-name}/data_ingest/api/validate/`.
 
 ## Input
