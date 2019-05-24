@@ -1,169 +1,140 @@
-Validation Output (Alpha)
-Validation is outputting in json format, here’s roughly what it is outputting using Open API Specification.
+(Need to update to make it more FNS specific)
+### Responses
 
-```yaml
-  Error:
-    type: "object"
-    required:
-    - "severity"
-    - "code"
-    - "message"
-    - "error_columns"
-    properties:
-      severity:
-        type: "string"
-        enum:
-        - "Error"
-        - "Warning??"
-      code:
-        type: "integer"
-      message:
-        type: "string"
-      error_columns:
-        type: "array"
-        items: "integer"
+After data is posted to the `validate` endpoint, one will expect a JSON response.
 
-  Row:
-    type: "object"
-    required:
-    - "row_number"
-    - "data"
-    - "errors"
-    properties:
-      row_number:
-        type: "integer"
-      data:
-        type: "object"
-        description: "Include all the column names and its corresponding data"
-        ...
-      errors:
-        type: "array"
-        items:
-          $ref: "#/definition/Error"
+#### Code: 200 - OK
 
-  Table:
-    type: "object"
-    required:
-    - "invalid_row_count"
-    - "valid_row_count"
-    - "whole_table_errors"
-    - "headers"
-    - "rows"
-    properties:
-      invalid_row_count:
-        type: "integer"
-      valid_row_count:
-        type: "integer"
-      whole_table_errors:
-        type: "array"
-        items:
-          $ref: "#/definition/Error"
-      headers:
-        type: "array"
-        items: "string"
-      rows:
-        type: "array"
-        items: "#/definition/Row"
+##### Description
 
-  Output:
-    type: "object"
-    required:
-    - "tables"
-    - "valid"
-    - "valid_row_count"
-    - "invalid_row_count"
-    properties:
-      tables:
-        type: "array"
-        items:
-          $ref: "#/definitions/Table"
-      valid:
-        type: "boolean"
-      valid_row_count:
-        type: "integer"
-      invalid_row_count:
-        type: "integer"
-```
+The response will be a JSON object with the following items:
+  - **tables** - a list of **table** JSON objects
+  - **valid** - boolean to indicates whether the data is valid or not
 
-A Sample output would look something like this (This doesn't have the actual data used by USDA, but JSON object keys look the same):
+##### Definitions
+  - **table** - a JSON object with the following items:
+    - **headers** - a list of field names for the data
+    - **whole_table_errors** - a list of **error** JSON objects that are related to the entire table
+    - **rows** - a list of **row** JSON objects
+    - **valid_row_count** - an integer indicates the number of valid rows in the data
+    - **invalid_row_count** - an integer indicates the number of invalid rows in the data
+
+
+  - **row** -  a JSON object that indicates the errors each row has:
+    - **row_number** - a number to indicate the row
+    - **errors** - a list of **error** JSON objects for this row
+    - **data** - a dictionary of key (field name) / value (data for that field) pairs
+
+
+  - **error** - a JSON object that indicates the details of an error
+    - **severity** - severity of this error, right now `Error` or `Warning`
+    - **code** - error code.  See [Error Codes](#error-codes) for details
+    - **message** - error message that describe what the error is
+    - **error_columns** - a list of all the field names that are associated with this error
+
+##### Example Value
 
 ```json
 {
-    "valid": false,
     "tables": [
         {
-            "valid_row_count": 2,
-            "invalid_row_count": 3,
             "headers": [
-                "Name",
-                "Title",
-                "level"
+                "category",
+                "dollars_budgeted",
+                "dollars_spent",
+                "extra"
+            ],
+            "whole_table_errors": [
+                {
+                    "severity": "Error",
+                    "code": "extra-header",
+                    "message": "There is an extra header in column 4",
+                    "error_columns": []
+                }
             ],
             "rows": [
                 {
                     "row_number": 2,
-                    "errors": [],
+                    "errors": [
+                        {
+                            "severity": "Error",
+                            "code": "blank-row",
+                            "message": "Row 2 is completely blank",
+                            "error_columns": []
+                        }
+                    ],
                     "data": {
-                        "Name": "Guido",
-                        "Title": "BDFL",
-                        "level": "20"
+                        "category": "",
+                        "dollars_budgeted": "",
+                        "dollars_spent": "",
+                        "extra": ""
                     }
                 },
                 {
                     "row_number": 3,
-                    "errors": [
-                        {
-                            "code": "blank-row",
-                            "message": "Row 3 is completely blank",
-                            "message-data": {}
-                        }
-                    ],
-                    "data": {}
+                    "errors": [],
+                    "data": {
+                        "category": "pencils",
+                        "dollars_budgeted": "500",
+                        "dollars_spent": "400",
+                        "extra": "1"
+                    }
                 },
                 {
                     "row_number": 4,
                     "errors": [
                         {
-                            "code": "extra-value",
-                            "column-number": 4,
-                            "message": "Row 4 has an extra value in column 4",
-                            "message-data": {}
+                            "severity": "Error",
+                            "code": null,
+                            "message": "spending should not exceed budget",
+                            "error_columns": [
+                                "dollars_budgeted",
+                                "dollars_spent"
+                            ]
                         }
                     ],
                     "data": {
-                        "Name": "Catherine",
-                        "Title": "",
-                        "level": "9"
-                    }
-                },
-                {
-                    "row_number": 5,
-                    "errors": [
-                        {
-                            "code": "blank-row",
-                            "message": "Row 5 is completely blank",
-                            "message-data": {}
-                        }
-                    ],
-                    "data": {
-                        "Name": "",
-                        "Title": ""
-                    }
-                },
-                {
-                    "row_number": 6,
-                    "errors": [],
-                    "data": {
-                        "Name": "Tony",
-                        "Title": "Engineer",
-                        "level": "10"
+                        "category": "red tape",
+                        "dollars_budgeted": "2000",
+                        "dollars_spent": "2300",
+                        "extra": "2"
                     }
                 }
             ],
-            "whole_table_errors": []
+            "valid_row_count": 1,
+            "invalid_row_count": 2
         }
     ],
-    "valid_row_count": 2,
-    "invalid_row_count": 3
+    "valid": false
+}
+```
+
+##### Error Codes
+
+Each validator will provide a different set of error codes.  Some of the codes will be provided by the validator based on the available checks it performs.  Some validators will require app's owner to define their own set of error codes.  In this case, the app's owner will provide the error code specification.
+
+###### GoodTables Validator
+
+GoodTables validator comes with its own set of error codes.  See the [validation](https://github.com/frictionlessdata/goodtables-py#validation) it performs where each check is an error code. Here's the [data quality specification](https://github.com/frictionlessdata/data-quality-spec/blob/master/spec.json) that defines all the available error codes from GoodTables.
+
+###### Rowwise Validator
+
+This includes both JSON Logic Validator and SQL Validator.  This type of validators requires the app's owner to define an error code for each rule definition.  Check with app's owner to obtain a list of error codes.  For more details on how to create your own rules, see [documentation on customizing a rowwise validator](customize.md#with-a-rowwise-validator).
+
+
+#### Code: 400 - Bad Request
+
+##### Description
+
+The response will be a JSON object to indicate the error.
+
+
+##### Example Value
+
+i.e. This is to indicate incorrect JSON format when media type is JSON.
+
+```json
+{
+    "detail": "JSON parse error - Expecting value: line 1 column 1 (char 0)"
 }
 ```
