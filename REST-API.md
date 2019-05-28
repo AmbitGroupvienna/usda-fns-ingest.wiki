@@ -2,10 +2,6 @@
 
 Some operations of the FNS Data Validation Service are available via a RESTful API.
 
-## List uploads
-
-`GET` to `/data_ingest/api/` for a list of all uploads.
-
 ## Validate
 
 `POST` to `/data_ingest/api/validate/` to apply your app's validator
