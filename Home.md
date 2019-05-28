@@ -12,5 +12,6 @@ Note: This API is currently in development. Please let us know if you encounter 
     - [[Validation Output]]
     - [[FNS 742 Field Mappings]]
 * For Maintainers (Modifying and Recovering the FNS Validation Service):
-  * [[Installation]] & [[Deployment]]
+  * [[Installation]]
+  * [[Deployment]]
   * [[Web UI]]
