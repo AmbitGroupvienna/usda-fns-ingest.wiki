@@ -6,7 +6,7 @@ Note: This API is currently in development. Please let us know if you encounter 
 
 ### Sections
 
-* For Users (Using the FNS Validation Service)
+* For Users (Using the FNS Validation Service):
     - [[REST API]]
     - [[Input]]
     - [[Validation Output]]
