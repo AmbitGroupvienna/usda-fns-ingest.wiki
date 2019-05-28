@@ -244,7 +244,7 @@ The response will be a JSON object with the following items:
 
 ##### Error Codes
 
-There are different types of error codes being used here.  There are error codes provided by [GoodTables Validator](#GoodTables-Validator), and FNS Edit Checks.
+There are different types of error codes being used here.  There are error codes provided by [GoodTables Validator](#GoodTables-Validator), and [FNS Edit Checks](#FNS-Edit-Checks).
 
 ###### GoodTables Validator
 
