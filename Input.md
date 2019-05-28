@@ -6,13 +6,13 @@ The data will have keys (if JSON format) or headers (if CSV format).  These keys
 ## Single or Bulk
 
 ### JSON
-The data can be a single object or an array of object.
+The data will be an array of a single object.
 
 #### Sample JSON POST body
 TBD
 
 ### CSV
-The data can be a single row or multiple rows.
+The data will have a header and a single row.
 
 #### Sample CSV POST body
 TBD
