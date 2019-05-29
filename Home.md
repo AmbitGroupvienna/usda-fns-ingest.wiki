@@ -15,3 +15,4 @@ Note: This API is currently in development. Please let us know if you encounter 
   * [[Installation]]
   * [[Deployment]]
   * [[Web UI]] (For Testing Only)
+  * [[Recovery]]
