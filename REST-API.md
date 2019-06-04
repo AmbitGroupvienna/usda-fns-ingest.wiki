@@ -1,14 +1,18 @@
 # API
 
-Some operations of the FNS Data Validation Service are available via a RESTful API.
+FNS Data Validation Service is available via a RESTful API.
+
+See [[Input]] for details on how to put together the file for validation.  The service currently accepts two `Content-Type`: `application/json` and `text/csv`.
 
 ## Validate
 
 `POST` to `/data_ingest/api/validate/` to apply your app's validator
-to a payload.  This will not insert the rows, but will provide 
+to a payload.  This will not save the data submitted, but will provide 
 error information.
 
-### Validate JSON data
+### Validate JSON data - `Content-Type`: `application/json`
+
+See details on [how to put a JSON Input together](https://github.com/18F/usda-fns-ingest/wiki/Input#JSON).
 
 ```bash
 ~$ curl -X POST -H "Content-Type: application/json" -d @test_cases.json https://usda-fns-ingestor.app.cloud.gov/data_ingest/api/validate/
@@ -31,7 +35,9 @@ resp = requests.post(url, json=content)
 resp.json()
 ```
 
-### Validate CSV data
+### Validate CSV data - `Content-Type`: `text/csv`
+
+See details on [how to put a CSV Input together](https://github.com/18F/usda-fns-ingest/wiki/Input#CSV).
 
 ```bash 
 ~$ curl -X POST -H "Content-Type: text/csv" --data-binary @usda_cases.csv https://usda-fns-ingestor.app.cloud.gov/data_ingest/api/validate/
