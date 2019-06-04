@@ -7,7 +7,7 @@ The data will have keys (if JSON format) or headers (if CSV format).  These keys
 Each field is being checked against a specific data type.  Please refer to the [table schema](https://github.com/18F/usda-fns-ingest/blob/master/usda_fns_ingestor/usda_fns.json) for each field's data type.
 
 ### JSON
-The data will be an array of a single object.
+The data will be an array of a single object.  This can be saved in a file, and then pass to the endpoint for validation.  See [[REST API]] for details on how to do a POST request with this data.
 
 #### Sample JSON POST body
 ```json
@@ -92,7 +92,7 @@ The data will be an array of a single object.
 ```
 
 ### CSV
-The data will have a header and a single row.
+The data will have a header and a single row.  This can be saved in a file, and then pass to the endpoint for validation.  See [[REST API]] for details on how to do a POST request with this data.
 
 #### Sample CSV POST body
 ```csv
