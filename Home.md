@@ -7,8 +7,8 @@ Note: This API is currently in development. Please let us know if you encounter 
 ### Sections
 
 * For Users (Using the FNS Validation Service):
-    - [[REST API]]
     - [[Input]]
+    - [[REST API]]
     - [[Validation Output]]
     - [[FNS 742 Field Mappings]]
 * For Maintainers (Modifying and Recovering the FNS Validation Service):
