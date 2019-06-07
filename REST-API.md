@@ -4,6 +4,8 @@ FNS Data Validation Service is available via a RESTful API.
 
 See [[Input]] for details on how to put together the file for validation.  The service currently accepts two `Content-Type`: `application/json` and `text/csv`.
 
+See [[Validation Output]] to interpret the response from this request.
+
 ## Validate
 
 `POST` to `/data_ingest/api/validate/` to apply your app's validator
