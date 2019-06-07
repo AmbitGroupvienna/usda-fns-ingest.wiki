@@ -1,4 +1,4 @@
-When using validation service, the `/data-ingest/validate` endpoint requires a `POST` body.  This body can either be in JSON format (application/json) or in CSV format (text/csv).
+When using validation service, the `/data-ingest/validate` endpoint requires a `POST` body.  This body can either be in JSON format (`Content-Type`: `application/json`) or in CSV format (`Content-TYpe`: `text/csv`).  HTTP `Content-Type` header is needed when sending the `POST` request.
 
 ## Keys and Headers
 The data will have keys (if JSON format) or headers (if CSV format).  These keys and headers are specified under the **New Name Used** columns in [[FNS 742 Field Mappings]].
