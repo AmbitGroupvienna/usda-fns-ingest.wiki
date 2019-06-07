@@ -20,7 +20,7 @@ The response will be a JSON object with the following items:
 
 
   - **row** -  a JSON object that indicates the errors each row has:
-    - **row_number** - a number to indicate the row
+    - **row_number** - a number to indicate the row.  row_number starts at 2 if there's error in that row because row 1 is the header row, and row 2 is the first data row.
     - **errors** - a list of **error** JSON objects for this row
     - **data** - a dictionary of key (field name) / value (data for that field) pairs
 
