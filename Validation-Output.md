@@ -118,7 +118,7 @@ The response will be a JSON object with the following items:
                     "severity": "Error",
                     "code": "extra-header",
                     "message": "There is an extra header in column 74 (extra)",
-                    "error_columns": ['extra']
+                    "error_columns": ["extra"]
                 }
             ],
             "rows": [
