@@ -9,7 +9,7 @@ Each field is being checked against a specific data type.  Please refer to the [
 ### JSON
 The data will be an array of a single object.  This can be saved in a file, and then pass to the endpoint for validation.  See [[REST API]] for details on how to do a POST request with this data.
 
-#### Sample JSON POST body with validate data (the response will produce no errors)
+#### Sample JSON POST body with validate data (the response will have no errors)
 ```json
 [
   {
@@ -89,7 +89,7 @@ The data will be an array of a single object.  This can be saved in a file, and 
   }
 ]
 ```
-#### Sample JSON POST body with invalidate data (the response will produce errors)
+#### Sample JSON POST body with invalidate data (the response will have errors)
 ```json
 [
   {
@@ -173,13 +173,13 @@ The data will be an array of a single object.  This can be saved in a file, and 
 ### CSV
 The data will have a header and a single row.  This can be saved in a file, and then pass to the endpoint for validation.  See [[REST API]] for details on how to do a POST request with this data.
 
-#### Sample CSV POST body with validate data (the response will produce no errors)
+#### Sample CSV POST body with validate data (the response will have no errors)
 ```csv
 state_id,type_sfa_private,school_year_from,school_year_to,S11A_non_rcci_schl,S11B_non_rcci_stud,S12A_rcci_schl,S12B_rcci_stud,S12aA_rcci_day_schl,S12aB_rcci_day_stud,S12bA_rcci_non_day_schl,S12bB_rcci_non_day_stud,S21A_base_23_schl,S21B_base_23_stud,S22A_non_base_23_schl,S22B_non_base_23_stud,S22aB_non_base_23_free_stud,S22bB_non_base_23_rp_stud,S23A_cep_schl,S23B_cep_stud,S24A_alt_both_schl,S24B_alt_both_stud,S25A_alt_one_only_schl,S25B_alt_one_only_stud,S31_dc_not_required,S32B_dc_snap_stud,S33B_dc_other_stud,S34B_free_snap_letter_stud,S41A_free_doc_apps,S41B_free_doc_stud,S42A_free_inc_apps,S42B_free_inc_stud,S43A_rp_inc_apps,S43B_rp_inc_stud,T1_tot_free,T2_tot_rp,S51_exempt,S52_yes_by_verif,S52_yes_after_verif,S52_no_verif,S531_verif_type_standard,S532_verif_type_alt_1,S533_verif_type_alt_2,S54_error,S55_selected_apps,S56_no_verif_sfa,S57A_confirm_verf_apps,S57B_confirm_verf_stud,S58A1a_free_cat_r_nc_apps,S58A1b_free_cat_r_nc_stud,S58A2a_free_cat_r_rp_apps,S58A2b_free_cat_r_rp_stud,S58A3a_free_cat_r_paid_apps,S58A3b_free_cat_r_paid_stud,S58A4a_free_cat_n_paid_apps,S58A4b_free_cat_n_paid_stud,S58B1a_free_inc_r_nc_apps,S58B1b_free_inc_r_nc_stud,S58B2a_free_inc_r_rp_apps,S58B2b_free_inc_r_rp_stud,S58B3a_free_inc_r_paid_apps,S58B3b_free_inc_r_paid_stud,S58B4a_free_inc_n_paid_apps,S58B4b_free_inc_n_paid_stud,S58C1a_rp_r_nc_apps,S58C1b_rp_r_nc_stud,S58C2a_rp_r_free_apps,S58C2b_rp_r_free_stud,S58C3a_rp_r_paid_apps,S58C3b_rp_r_paid_stud,S58C4a_rp_n_paid_apps,S58C4b_rp_n_paid_stud,VC1_for_cause
 CA,0,2016,2017,17,8747,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ,2320,200,0,39,49,406,685,290,505,3254,505,0,1,0,0,1,0,0,37,23,1,0,0,1,1,0,0,0,0,1,3,3,5,0,0,0,0,9,17,5,9,0,0,0,0,4,8,0
 ```
 
-#### Sample CSV POST body with invalidate data (the response will produce errors)
+#### Sample CSV POST body with invalidate data (the response will have errors)
 ```csv
 state_id,type_sfa_private,school_year_from,school_year_to,S11A_non_rcci_schl,S11B_non_rcci_stud,S12A_rcci_schl,S12B_rcci_stud,S12aA_rcci_day_schl,S12aB_rcci_day_stud,S12bA_rcci_non_day_schl,S12bB_rcci_non_day_stud,S21A_base_23_schl,S21B_base_23_stud,S22A_non_base_23_schl,S22B_non_base_23_stud,S22aB_non_base_23_free_stud,S22bB_non_base_23_rp_stud,S23A_cep_schl,S23B_cep_stud,S24A_alt_both_schl,S24B_alt_both_stud,S25A_alt_one_only_schl,S25B_alt_one_only_stud,S31_dc_not_required,S32B_dc_snap_stud,S33B_dc_other_stud,S34B_free_snap_letter_stud,S41A_free_doc_apps,S41B_free_doc_stud,S42A_free_inc_apps,S42B_free_inc_stud,S43A_rp_inc_apps,S43B_rp_inc_stud,T1_tot_free,T2_tot_rp,S51_exempt,S52_yes_by_verif,S52_yes_after_verif,S52_no_verif,S531_verif_type_standard,S532_verif_type_alt_1,S533_verif_type_alt_2,S54_error,S55_selected_apps,S56_no_verif_sfa,S57A_confirm_verf_apps,S57B_confirm_verf_stud,S58A1a_free_cat_r_nc_apps,S58A1b_free_cat_r_nc_stud,S58A2a_free_cat_r_rp_apps,S58A2b_free_cat_r_rp_stud,S58A3a_free_cat_r_paid_apps,S58A3b_free_cat_r_paid_stud,S58A4a_free_cat_n_paid_apps,S58A4b_free_cat_n_paid_stud,S58B1a_free_inc_r_nc_apps,S58B1b_free_inc_r_nc_stud,S58B2a_free_inc_r_rp_apps,S58B2b_free_inc_r_rp_stud,S58B3a_free_inc_r_paid_apps,S58B3b_free_inc_r_paid_stud,S58B4a_free_inc_n_paid_apps,S58B4b_free_inc_n_paid_stud,S58C1a_rp_r_nc_apps,S58C1b_rp_r_nc_stud,S58C2a_rp_r_free_apps,S58C2b_rp_r_free_stud,S58C3a_rp_r_paid_apps,S58C3b_rp_r_paid_stud,S58C4a_rp_n_paid_apps,S58C4b_rp_n_paid_stud,VC1_for_cause
 VA,0,2017,2018,30,5,10,3,12,4,12,5,8,1,14,1,1,1,17,1,16,1,57,1,1,26,73,45,1,1,1,1,7,100,20,1,0,1,1,1,1,1,1,10,10,10,144,144,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10
