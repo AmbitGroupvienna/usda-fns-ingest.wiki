@@ -38,3 +38,5 @@ cf push
 Details on which application and database to push to is specified in the `manifest.yml` file.
 
 Other CloudFoundry platforms and Heroku should work similarly, though different plans may be available (see `cf marketplace`)
+
+In case you would like to understand how it was originally set up, check out [[Cloud.gov setup]] instructions.
