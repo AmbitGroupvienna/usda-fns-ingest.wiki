@@ -8,5 +8,6 @@
 * For Maintainers (Modifying and Recovering the FNS Validation Service):
   * [[Installation]]
   * [[Deployment]]
+  * [[Cloud.gov setup]]
   * [[Web UI]] (For Testing Only)
   * [[Recovery]]
