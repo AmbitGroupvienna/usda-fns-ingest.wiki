@@ -1,8 +1,8 @@
 # Cloud.gov setup
 
-These instructions were adapted from [Django-Data-Ingest Cloud.gov setup page](https://github.com/18F/django-data-ingest/blob/master/docs/cloud.gov.md).  This shows how you can set it was set up originally, so you can find all the parts that are related to the setup.
+These instructions were adapted from [Django-Data-Ingest Cloud.gov setup page](https://github.com/18F/django-data-ingest/blob/master/docs/cloud.gov.md).  This shows how it was set up originally.
 
-If you would like to deploy your project to [cloud.gov](https://cloud.gov/), here's a quick installation guide.  Please note that this is an example of how you can deploy to [cloud.gov](https://cloud.gov/).  There are other ways that may fit better for your deployment pipeline.  Please refer to [cloud.gov documentation](https://cloud.gov/docs/) for other ways.
+Please note that this is an example of how you can deploy to [cloud.gov](https://cloud.gov/).  There are other ways that may fit better for your deployment pipeline.  Please refer to [cloud.gov documentation](https://cloud.gov/docs/) for other ways.
 
 In your `usda-fns-ingest/usda_fns_ingestor/usda_fns_ingestor/settings.py`:
 
