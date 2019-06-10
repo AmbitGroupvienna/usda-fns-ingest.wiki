@@ -39,4 +39,4 @@ Details on which application and database to push to is specified in the `manife
 
 Other CloudFoundry platforms and Heroku should work similarly, though different plans may be available (see `cf marketplace`)
 
-In case you would like to understand how it was originally set up, check out [[Cloud.gov setup]] instructions.
+In case you would like to understand how it was originally set up, check out [[Cloud.gov setup]] instructions.  It will also help you understand how to make changes, and how to update dependencies on the platform.
