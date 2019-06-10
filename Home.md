@@ -4,16 +4,4 @@ The FNS Data Validation Service is an Application Program Interface (API) that l
 
 Note: This API is currently in development. Please let us know if you encounter any problems or confusions when using it. [Your feedback](https://github.com/18F/usda-fns-ingest/issues) will help us make this tool better and more user-friendly.
 
-### Sections
-
-* For Users (Using the FNS Validation Service):
-    - [[Input]]
-    - [[REST API]]
-    - [[Validation Output]]
-    - [[FNS 742 Field Mappings]]
-* For Maintainers (Modifying and Recovering the FNS Validation Service):
-  * [[Installation]]
-  * [[Deployment]]
-  * [[Cloud.gov setup]]
-  * [[Web UI]] (For Testing Only)
-  * [[Recovery]]
+See sidebar on the right for details on how to use and maintain this API.
