@@ -32,6 +32,8 @@ STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 
 Generate a `requirements.txt` file from the `Pipfile.lock` in your base directory.  Run the following from the shell in your base directory.
 
+**Please note that**, this setup requires the use of `requirements.txt` and not the `Pipfile` or `Pipfile.lock`.  So if you changed dependencies in `Pipfile` or `Pipfile.lock`, this needs to be re-run to get the latest dependencies.
+
 ```bash
 pipenv lock -r > requirements.txt
 ```
@@ -69,5 +71,5 @@ On cloud.gov, you will need to create a service instance for your database, whic
 Once everything is in place, you can push the application to cloud.gov.  You will first need to log into cloud.gov and go to your org and space.  If you ever need to re-deploy your application, you can also use this command from `usda-fns-ingest/usda_fns_ingestor`.  See [deployment documentation](https://cloud.gov/docs/apps/deployment/) on cloud.gov for more details.
 
 ```bash
-cf push usda-fns-ingestor-db
+cf push usda-fns-ingestor
 ```
