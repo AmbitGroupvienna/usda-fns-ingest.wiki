@@ -1,6 +1,8 @@
-Current field names have some extra data such as `_16_` prefix and inconsistency with capitalization.  Here's a new suggestion to clean them up.  There are a few fields that will no longer be required because the purpose of the tool is to help validate the data before submission, and not to identify a particular school.
+These are the headers (CSV format) and keys (JSON format) being used in the API input file.  Consider the column "New Name Used" here as the latest you should use.
 
-| Fields in FNS-742 | Name used in USDA Data Ingestor | New Name Used |
+The old field names have some extra data such as `_16_` prefix and inconsistency with capitalization.  Here's a new name used in the API.  There are a few fields that will no longer be required because the purpose of the tool is to help validate the data before submission, and not to identify a particular school.  These fields are strike-out here.
+
+| Fields in FNS-742 | Name used in old USDA Data Ingestor (No longer being used now) | New Name Used |
 |-------------------|-----------------------------------|------------------|
 | State Agency Name | _16_State_ID | state_id |
 | ~~SFA ID #~~ | ~~_16_SFA_ID~~ | ~~sfa_id~~ |
