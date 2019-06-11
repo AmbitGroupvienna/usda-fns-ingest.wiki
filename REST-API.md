@@ -13,15 +13,11 @@ to a payload.  This will not save the data submitted, but will provide
 error information.
 
 ### Validate JSON data - `Content-Type`: `application/json`
-
 See details on [how to put a JSON Input together](https://github.com/18F/usda-fns-ingest/wiki/Input#JSON).
 
+To do it from the command line using `curl`:
 ```bash
-~$ curl -X POST -H "Content-Type: application/json" -d @test_cases.json https://usda-fns-ingestor.app.cloud.gov/data_ingest/api/validate/
-```
-
-```bash    
-~$ curl -X POST -H "Content-Type: application/json" -d @test_cases.json http://localhost:8000/data_ingest/api/validate/
+curl -X POST -H "Content-Type: application/json" -d @test_cases.json https://usda-fns-ingestor.app.cloud.gov/data_ingest/api/validate/
 ```
 
 or, in Python,
@@ -37,18 +33,16 @@ resp = requests.post(url, json=content)
 resp.json()
 ```
 
+You can also use a language of your choice to implement.
+
 ### Validate CSV data - `Content-Type`: `text/csv`
 
 See details on [how to put a CSV Input together](https://github.com/18F/usda-fns-ingest/wiki/Input#CSV).
 
+To do it from the command line using `curl`:
 ```bash 
-~$ curl -X POST -H "Content-Type: text/csv" --data-binary @usda_cases.csv https://usda-fns-ingestor.app.cloud.gov/data_ingest/api/validate/
-```
-
-```bash   
-~$ curl -X POST -H "Content-Type: text/csv" --data-binary @usda_cases.csv http://localhost:8000/data_ingest/api/validate/
-```
-    
+curl -X POST -H "Content-Type: text/csv" --data-binary @usda_cases.csv https://usda-fns-ingestor.app.cloud.gov/data_ingest/api/validate/
+```    
 or, in Python,
 
 ```python
@@ -60,3 +54,5 @@ with open('test_cases.csv') as infile:
 resp = requests.post(url, data=content, headers={"Content-Type": "text/csv"})
 resp.json()
 ```
+
+You can also use a language of your choice to implement.
