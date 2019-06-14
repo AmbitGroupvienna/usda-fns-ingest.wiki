@@ -29,7 +29,7 @@ The response will be a JSON object with the following items:
     - `severity` - severity of this error, right now `Error` or `Warning`
     - `code` - error code.  See [Error Codes](#error-codes) for details
     - `message` - error message that describe what the error is
-    - `error_columns` - a list of all the field names that are associated with this error
+    - `fields` - a list of all the field names that are associated with this error
 
 ##### Example Value
 
@@ -118,7 +118,7 @@ The response will be a JSON object with the following items:
                     "severity": "Error",
                     "code": "extra-header",
                     "message": "There is an extra header in column 74 (extra)",
-                    "error_columns": ["extra"]
+                    "fields": ["extra"]
                 }
             ],
             "rows": [
@@ -129,7 +129,7 @@ The response will be a JSON object with the following items:
                             "severity": "Error",
                             "code": "1",
                             "message": "Total schools (not including RCCIs) cannot be greater than total students in school. (In other words, there cannot be more schools than students.) Please correct the numbers in fields 1-1:A and/or 1-1:B.",
-                            "error_columns": [
+                            "fields": [
                                 "S11A_non_rcci_schl",
                                 "S11B_non_rcci_stud"
                             ]
@@ -138,7 +138,7 @@ The response will be a JSON object with the following items:
                             "severity": "Error",
                             "code": "2",
                             "message": "Total RCCIs cannot be greater than students in RCCIs. (In other words, there cannot be more RCCIs than students.) Please correct the numbers in fields 1-2:A and/or 1-2:B.",
-                            "error_columns": [
+                            fields": [
                                 "S12A_rcci_schl",
                                 "S12B_rcci_stud"
                             ]
@@ -148,7 +148,7 @@ The response will be a JSON object with the following items:
                             "severity": "Warning",
                             "code": "124W",
                             "message": "The number of applications reported as being verified for cause is greater than the total number of approved applications. (For this to be correct, applications must have been selected for verification for cause after October 1st.)  Please confirm the numbers in Section 4 and/or VC-1.",
-                            "error_columns": [
+                            "fields": [
                                 "S41A_free_doc_apps",
                                 "S42A_free_inc_apps",
                                 "S43A_rp_inc_apps",
